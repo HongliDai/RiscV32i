@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_rv32i_cpu_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="rv32i_pkg" />
+            <top_module name="tb_rv32i_cpu" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="212401fs"></ZoomEndTime>
+      <Cursor1Time time="109300fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="237"></NameColumnWidth>
+      <ValueColumnWidth column_width="167"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="44" />
+   <wvobject fp_name="/tb_rv32i_cpu/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/led" type="array">
+      <obj_property name="ElementShortName">led[31:0]</obj_property>
+      <obj_property name="ObjectShortName">led[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/pc_n" type="array">
+      <obj_property name="ElementShortName">pc_n[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_n[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_rom/inst/douta" type="array">
+      <obj_property name="ElementShortName">douta[31:0]</obj_property>
+      <obj_property name="ObjectShortName">douta[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/imem_addr" type="array">
+      <obj_property name="ElementShortName">imem_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">imem_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/ifid_pc" type="array">
+      <obj_property name="ElementShortName">ifid_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ifid_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/dmem_req" type="logic">
+      <obj_property name="ElementShortName">dmem_req</obj_property>
+      <obj_property name="ObjectShortName">dmem_req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/dmem_we" type="logic">
+      <obj_property name="ElementShortName">dmem_we</obj_property>
+      <obj_property name="ObjectShortName">dmem_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/dmem_wmask" type="array">
+      <obj_property name="ElementShortName">dmem_wmask[3:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_wmask[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/dmem_addr" type="array">
+      <obj_property name="ElementShortName">dmem_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/dmem_wdata" type="array">
+      <obj_property name="ElementShortName">dmem_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/dmem_rdata" type="array">
+      <obj_property name="ElementShortName">dmem_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/id_rs2" type="array">
+      <obj_property name="ElementShortName">id_rs2[4:0]</obj_property>
+      <obj_property name="ObjectShortName">id_rs2[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/id_rdata2" type="array">
+      <obj_property name="ElementShortName">id_rdata2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">id_rdata2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/fwd_b_sel" type="array">
+      <obj_property name="ElementShortName">fwd_b_sel[1:0]</obj_property>
+      <obj_property name="ObjectShortName">fwd_b_sel[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/ex_fwd_b" type="array">
+      <obj_property name="ElementShortName">ex_fwd_b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ex_fwd_b[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/idex_rs2_data" type="array">
+      <obj_property name="ElementShortName">idex_rs2_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">idex_rs2_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/exmem_rs2_fwd" type="array">
+      <obj_property name="ElementShortName">exmem_rs2_fwd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">exmem_rs2_fwd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/u_regfile/regs" type="array">
+      <obj_property name="ElementShortName">regs[31:0][31:0]</obj_property>
+      <obj_property name="ObjectShortName">regs[31:0][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/idex_pc" type="array">
+      <obj_property name="ElementShortName">idex_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">idex_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/ex_redirect_pc" type="array">
+      <obj_property name="ElementShortName">ex_redirect_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ex_redirect_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/if_hold_valid" type="logic">
+      <obj_property name="ElementShortName">if_hold_valid</obj_property>
+      <obj_property name="ObjectShortName">if_hold_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/if_hold_pc" type="array">
+      <obj_property name="ElementShortName">if_hold_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">if_hold_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/if_hold_instr" type="array">
+      <obj_property name="ElementShortName">if_hold_instr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">if_hold_instr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/pc_f" type="array">
+      <obj_property name="ElementShortName">pc_f[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_f[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/imem_rdata" type="array">
+      <obj_property name="ElementShortName">imem_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">imem_rdata[31:0]</obj_property>
+      <obj_property name="CustomSignalColor">#A52A2A</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/ifid_instr" type="array">
+      <obj_property name="ElementShortName">ifid_instr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ifid_instr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/id_instr_mux" type="array">
+      <obj_property name="ElementShortName">id_instr_mux[31:0]</obj_property>
+      <obj_property name="ObjectShortName">id_instr_mux[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/idex_instr" type="array">
+      <obj_property name="ElementShortName">idex_instr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">idex_instr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/load_use_hazard" type="logic">
+      <obj_property name="ElementShortName">load_use_hazard</obj_property>
+      <obj_property name="ObjectShortName">load_use_hazard</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/ex_redirect" type="logic">
+      <obj_property name="ElementShortName">ex_redirect</obj_property>
+      <obj_property name="ObjectShortName">ex_redirect</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/memwb_rd_en" type="logic">
+      <obj_property name="ElementShortName">memwb_rd_en</obj_property>
+      <obj_property name="ObjectShortName">memwb_rd_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/memwb_rd" type="array">
+      <obj_property name="ElementShortName">memwb_rd[4:0]</obj_property>
+      <obj_property name="ObjectShortName">memwb_rd[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/memwb_result" type="array">
+      <obj_property name="ElementShortName">memwb_result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">memwb_result[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/wb_reg_we" type="logic">
+      <obj_property name="ElementShortName">wb_reg_we</obj_property>
+      <obj_property name="ObjectShortName">wb_reg_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/wb_reg_rd" type="array">
+      <obj_property name="ElementShortName">wb_reg_rd[4:0]</obj_property>
+      <obj_property name="ObjectShortName">wb_reg_rd[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/wb_reg_wdata" type="array">
+      <obj_property name="ElementShortName">wb_reg_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wb_reg_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/ex_allow_in" type="logic">
+      <obj_property name="ElementShortName">ex_allow_in</obj_property>
+      <obj_property name="ObjectShortName">ex_allow_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/ex_allow_out" type="logic">
+      <obj_property name="ElementShortName">ex_allow_out</obj_property>
+      <obj_property name="ObjectShortName">ex_allow_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/mem_allow_in" type="logic">
+      <obj_property name="ElementShortName">mem_allow_in</obj_property>
+      <obj_property name="ObjectShortName">mem_allow_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/mem_allow_out" type="logic">
+      <obj_property name="ElementShortName">mem_allow_out</obj_property>
+      <obj_property name="ObjectShortName">mem_allow_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/wb_allow_in" type="logic">
+      <obj_property name="ElementShortName">wb_allow_in</obj_property>
+      <obj_property name="ObjectShortName">wb_allow_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rv32i_cpu/u_top/u_core/wb_allow_out" type="logic">
+      <obj_property name="ElementShortName">wb_allow_out</obj_property>
+      <obj_property name="ObjectShortName">wb_allow_out</obj_property>
+   </wvobject>
+</wave_config>
