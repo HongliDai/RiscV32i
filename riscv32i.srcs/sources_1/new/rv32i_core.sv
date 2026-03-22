@@ -272,7 +272,6 @@ module rv32i_core (
   logic        wb_reg_we;
   logic [4:0]  wb_reg_rd;
   logic [31:0] wb_reg_wdata;
-  logic [31:0] id_rdata1_eff, id_rdata2_eff;
 
   regfile u_regfile (
     .clk   (clk),
@@ -285,19 +284,6 @@ module rv32i_core (
     .raddr2(id_rs2),
     .rdata2(id_rdata2)
   );
-
-  // WB->ID bypass: avoid sampling stale regfile data in ID/EX when a value is
-  // being written back in the same cycle (especially visible after reducing
-  // branch penalties with prediction).
-  always_comb begin
-    id_rdata1_eff = id_rdata1;
-    id_rdata2_eff = id_rdata2;
-
-    if (wb_reg_we && (wb_reg_rd != 5'd0) && (wb_reg_rd == id_rs1))
-      id_rdata1_eff = wb_reg_wdata;
-    if (wb_reg_we && (wb_reg_rd != 5'd0) && (wb_reg_rd == id_rs2))
-      id_rdata2_eff = wb_reg_wdata;
-  end
 
    // ID/EX
   logic [31:0] idex_pc, idex_instr, idex_rs1_data, idex_rs2_data, idex_imm;
@@ -362,8 +348,8 @@ module rv32i_core (
       if (id_allow_out) begin
         idex_pc          <= ifid_pc;
         idex_instr       <= id_instr_mux;
-        idex_rs1_data    <= id_rdata1_eff;
-        idex_rs2_data    <= id_rdata2_eff;
+        idex_rs1_data    <= id_rdata1;
+        idex_rs2_data    <= id_rdata2;
         idex_imm         <= id_imm;
         idex_rs1         <= id_rs1;
         idex_rs2         <= id_rs2;

@@ -3,10 +3,10 @@ module top_rv32i_cpu (
   input  logic       rst_n,
   output logic [31:0] led
 );
-  logic imem_req;
+  logic        imem_req;
   logic [31:0] imem_addr, imem_rdata;
-  logic dmem_req, dmem_we;
-  logic [3:0] dmem_wmask;
+  logic        dmem_req, dmem_we;
+  logic [3:0]  dmem_wmask;
   logic [31:0] dmem_addr, dmem_wdata, dmem_rdata;
 
   rv32i_core u_core (

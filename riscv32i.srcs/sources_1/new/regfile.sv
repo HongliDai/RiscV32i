@@ -20,8 +20,6 @@ module regfile (
     end
   end
 
-  always_comb begin
-    rdata1 = (raddr1 == 5'd0) ? 32'b0 : regs[raddr1];
-    rdata2 = (raddr2 == 5'd0) ? 32'b0 : regs[raddr2];
-  end
+  assign rdata1 = (raddr1 == 5'd0) ? 32'b0 : ((raddr1 == waddr) ? wdata : regs[raddr1]);
+  assign rdata2 = (raddr2 == 5'd0) ? 32'b0 : ((raddr2 == waddr) ? wdata : regs[raddr2]);
 endmodule
